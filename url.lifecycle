@@ -358,6 +358,29 @@
         }
       ],
       "evidence_sha256": "2f546717e33ca4108c20c0614f2f5dea6839264fffa5a6ae0fc68e1932d62630"
+    },
+    {
+      "slug": "agilerl-agilerl",
+      "entity": "AgileRL/AgileRL",
+      "canonical_url": "https://finetune.kymatalabs.com/p/agilerl-agilerl/",
+      "repository": "https://github.com/AgileRL/AgileRL",
+      "summary": "Publisher description of AgileRL/AgileRL: The complete post-training stack for LLMs, plus RL for any problem. SFT, DPO and multi-turn agentic RL, with evolutionary hyperparameter optimization built in. The saved 2026-11-29 catalog classified it under RLHF & Preference.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RLHF & Preference work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-29T17:44:45.748464+00:00",
+      "reviewed_on": "2026-11-30",
+      "last_successful_source_commit": "341aa0e2c7b405045d650e2436c1b0112478bae2",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/AgileRL/AgileRL/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "cdc7204591787d5ddde7f108f82d209d20e78ce8a597861159ab42598fe1fa95",
+          "blob_sha": "3d9606ed71eef64144a33d6b528b216d0d373d57"
+        }
+      ],
+      "evidence_sha256": "cdc7204591787d5ddde7f108f82d209d20e78ce8a597861159ab42598fe1fa95"
     }
   ],
   "retirements": [],
