@@ -2,7 +2,7 @@
 
 > The Fine-Tuning Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-05T17:55:20.709139+00:00
+Snapshot collected: 2026-12-06T17:49:53.470643+00:00
 Current catalog records: 185
 
 ## Sources and interpretation
@@ -31,8 +31,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [MakazhanAlpamys/Soup](https://finetune.kymatalabs.com/p/makazhanalpamys-soup/) — RLHF & Preference
 - [bentoml/OpenLLM](https://finetune.kymatalabs.com/p/bentoml-openllm/) — RLHF & Preference
 - [oumi-ai/oumi](https://finetune.kymatalabs.com/p/oumi-ai-oumi/) — RLHF & Preference
-- [Kiln-AI/Kiln](https://finetune.kymatalabs.com/p/kiln-ai-kiln/) — RLHF & Preference
 - [dipakkr/awesome-ai-engineering](https://finetune.kymatalabs.com/p/dipakkr-awesome-ai-engineering/) — Collections
+- [Kiln-AI/Kiln](https://finetune.kymatalabs.com/p/kiln-ai-kiln/) — RLHF & Preference
 - [h2oai/h2o-llmstudio](https://finetune.kymatalabs.com/p/h2oai-h2o-llmstudio/) — Training Frameworks
 - [amitshekhariitbhu/ai-engineering-interview-questions](https://finetune.kymatalabs.com/p/amitshekhariitbhu-ai-engineering-interview-questions/) — Quantize & Merge
 - [radixark/miles](https://finetune.kymatalabs.com/p/radixark-miles/) — RLHF & Preference
@@ -44,20 +44,20 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [pykeio/ort](https://finetune.kymatalabs.com/p/pykeio-ort/) — Fine-Tuning Tools
 - [google/tunix](https://finetune.kymatalabs.com/p/google-tunix/) — Fine-Tuning Tools
 - [AI-Hypercomputer/maxtext](https://finetune.kymatalabs.com/p/ai-hypercomputer-maxtext/) — Fine-Tuning Tools
+- [kubeflow/trainer](https://finetune.kymatalabs.com/p/kubeflow-trainer/) — Training Frameworks
 - [NVIDIA-NeMo/Nemotron](https://finetune.kymatalabs.com/p/nvidia-nemo-nemotron/) — RLHF & Preference
 - [dstackai/dstack](https://finetune.kymatalabs.com/p/dstackai-dstack/) — Fine-Tuning Tools
-- [kubeflow/trainer](https://finetune.kymatalabs.com/p/kubeflow-trainer/) — Training Frameworks
 - [roboflow/maestro](https://finetune.kymatalabs.com/p/roboflow-maestro/) — Fine-Tuning Tools
 - [ModelCloud/GPTQModel](https://finetune.kymatalabs.com/p/modelcloud-gptqmodel/) — RLHF & Preference
 - [baidu-baige/LoongForge](https://finetune.kymatalabs.com/p/baidu-baige-loongforge/) — RLHF & Preference
-- [InternScience/GraphGen](https://finetune.kymatalabs.com/p/internscience-graphgen/) — Training Data
 - [shootthesound/Fizgig](https://finetune.kymatalabs.com/p/shootthesound-fizgig/) — PEFT & LoRA
-- [calmrocks/ai-engineer-notebooks](https://finetune.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/) — PEFT & LoRA
+- [InternScience/GraphGen](https://finetune.kymatalabs.com/p/internscience-graphgen/) — Training Data
 - [georgian-io/LLM-Finetuning-Toolkit](https://finetune.kymatalabs.com/p/georgian-io-llm-finetuning-toolkit/) — PEFT & LoRA
-- [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
+- [calmrocks/ai-engineer-notebooks](https://finetune.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/) — PEFT & LoRA
 - [vllm-project/vime](https://finetune.kymatalabs.com/p/vllm-project-vime/) — Training Frameworks
 - [agentic-learning-ai-lab/deleting-weights](https://finetune.kymatalabs.com/p/agentic-learning-ai-lab-deleting-weights/) — Fine-Tuning Tools
 - [TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc](https://finetune.kymatalabs.com/p/tabethabult399205-virtual-card-usdt-finetuning-lora-rlhf-compute-vcc/) — RLHF & Preference
+- [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
 - [shibing624/MedicalGPT](https://finetune.kymatalabs.com/p/shibing624-medicalgpt/) — RLHF & Preference
 - [snowflakedb/ArcticTraining](https://finetune.kymatalabs.com/p/snowflakedb-arctictraining/) — Training Frameworks
 - [aibuildai-inc/aibuildai-llm-posttrain-agent](https://finetune.kymatalabs.com/p/aibuildai-inc-aibuildai-llm-posttrain-agent/) — Fine-Tuning Tools
