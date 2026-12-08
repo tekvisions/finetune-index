@@ -2,7 +2,7 @@
 
 > The Fine-Tuning Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-07T22:47:34.886263+00:00
+Snapshot collected: 2026-12-08T21:19:10.596261+00:00
 Current catalog records: 185
 
 ## Sources and interpretation
@@ -44,10 +44,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [stochasticai/xTuring](https://finetune.kymatalabs.com/p/stochasticai-xturing/) — PEFT & LoRA
 - [google/tunix](https://finetune.kymatalabs.com/p/google-tunix/) — Fine-Tuning Tools
 - [AI-Hypercomputer/maxtext](https://finetune.kymatalabs.com/p/ai-hypercomputer-maxtext/) — Fine-Tuning Tools
-- [dstackai/dstack](https://finetune.kymatalabs.com/p/dstackai-dstack/) — Fine-Tuning Tools
-- [kubeflow/trainer](https://finetune.kymatalabs.com/p/kubeflow-trainer/) — Training Frameworks
 - [pykeio/ort](https://finetune.kymatalabs.com/p/pykeio-ort/) — Fine-Tuning Tools
 - [NVIDIA-NeMo/Nemotron](https://finetune.kymatalabs.com/p/nvidia-nemo-nemotron/) — RLHF & Preference
+- [dstackai/dstack](https://finetune.kymatalabs.com/p/dstackai-dstack/) — Fine-Tuning Tools
+- [kubeflow/trainer](https://finetune.kymatalabs.com/p/kubeflow-trainer/) — Training Frameworks
 - [roboflow/maestro](https://finetune.kymatalabs.com/p/roboflow-maestro/) — Fine-Tuning Tools
 - [ModelCloud/GPTQModel](https://finetune.kymatalabs.com/p/modelcloud-gptqmodel/) — RLHF & Preference
 - [baidu-baige/LoongForge](https://finetune.kymatalabs.com/p/baidu-baige-loongforge/) — RLHF & Preference
@@ -57,8 +57,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [calmrocks/ai-engineer-notebooks](https://finetune.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/) — PEFT & LoRA
 - [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
 - [vllm-project/vime](https://finetune.kymatalabs.com/p/vllm-project-vime/) — Training Frameworks
-- [TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc](https://finetune.kymatalabs.com/p/tabethabult399205-virtual-card-usdt-finetuning-lora-rlhf-compute-vcc/) — RLHF & Preference
 - [agentic-learning-ai-lab/deleting-weights](https://finetune.kymatalabs.com/p/agentic-learning-ai-lab-deleting-weights/) — Fine-Tuning Tools
+- [TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc](https://finetune.kymatalabs.com/p/tabethabult399205-virtual-card-usdt-finetuning-lora-rlhf-compute-vcc/) — RLHF & Preference
 - [Goekdeniz-Guelmez/MLX-LoRA-Studio](https://finetune.kymatalabs.com/p/goekdeniz-guelmez-mlx-lora-studio/) — RLHF & Preference
 - [snowflakedb/ArcticTraining](https://finetune.kymatalabs.com/p/snowflakedb-arctictraining/) — Training Frameworks
 - [aibuildai-inc/aibuildai-llm-posttrain-agent](https://finetune.kymatalabs.com/p/aibuildai-inc-aibuildai-llm-posttrain-agent/) — Fine-Tuning Tools
