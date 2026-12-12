@@ -381,6 +381,52 @@
         }
       ],
       "evidence_sha256": "cdc7204591787d5ddde7f108f82d209d20e78ce8a597861159ab42598fe1fa95"
+    },
+    {
+      "slug": "georgian-io-llm-finetuning-toolkit",
+      "entity": "georgian-io/LLM-Finetuning-Toolkit",
+      "canonical_url": "https://finetune.kymatalabs.com/p/georgian-io-llm-finetuning-toolkit/",
+      "repository": "https://github.com/georgian-io/LLM-Finetuning-Toolkit",
+      "summary": "Publisher description of georgian-io/LLM-Finetuning-Toolkit: Toolkit for fine-tuning, ablating and unit-testing open-source LLMs. The saved 2026-12-11 catalog classified it under PEFT & LoRA.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for PEFT & LoRA work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T02:33:01.512594+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "6e2c4ba839df09cd868028e2142ddaeb3dbed01b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/georgian-io/LLM-Finetuning-Toolkit/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3d0caaf5e3f0ef9283de5c3c4132c9f6925551d9737055e694511020da099346",
+          "blob_sha": "01c387e22ae04907aee530b6b1b71c2eb4b07618"
+        }
+      ],
+      "evidence_sha256": "3d0caaf5e3f0ef9283de5c3c4132c9f6925551d9737055e694511020da099346"
+    },
+    {
+      "slug": "hhnqqq-mytransformers",
+      "entity": "hhnqqq/MyTransformers",
+      "canonical_url": "https://finetune.kymatalabs.com/p/hhnqqq-mytransformers/",
+      "repository": "https://github.com/hhnqqq/MyTransformers",
+      "summary": "Publisher description of hhnqqq/MyTransformers: This repository provides a comprehensive library for parallel training and LoRA algorithm implementations, supporting multiple parallel strategies and a rich collection of LoRA variants. It serves as a flexible and efficient model fine-tuning toolkit for researchers and developers. Please contact hehn@mail.ustc.edu.cn for detailed information. The saved 2026-12-11 catalog classified it under RLHF & Preference.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RLHF & Preference work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T02:33:01.512594+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "6e2c4ba839df09cd868028e2142ddaeb3dbed01b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/hhnqqq/MyTransformers/blob/main/readme.md",
+          "title": "Publisher README",
+          "evidence_sha256": "b8e797bf2983f3af8311bc440dd74ae6ec0292e835f10edcd4654bda9688e2fe",
+          "blob_sha": "c3d02dfdaccde27f284edcf8f702a3ee085165d6"
+        }
+      ],
+      "evidence_sha256": "b8e797bf2983f3af8311bc440dd74ae6ec0292e835f10edcd4654bda9688e2fe"
     }
   ],
   "retirements": [],
