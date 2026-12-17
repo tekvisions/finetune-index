@@ -2,7 +2,7 @@
 
 > The Fine-Tuning Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T19:25:34.973090+00:00
+Snapshot collected: 2026-12-17T15:46:21.425771+00:00
 Current catalog records: 186
 
 ## Sources and interpretation
@@ -43,8 +43,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [whitecircle/halo](https://finetune.kymatalabs.com/p/whitecircle-halo/) — RLHF & Preference
 - [FurkanGozukara/Stable-Diffusion](https://finetune.kymatalabs.com/p/furkangozukara-stable-diffusion/) — PEFT & LoRA
 - [roboflow/maestro](https://finetune.kymatalabs.com/p/roboflow-maestro/) — Fine-Tuning Tools
-- [stochasticai/xTuring](https://finetune.kymatalabs.com/p/stochasticai-xturing/) — PEFT & LoRA
 - [NVIDIA-NeMo/Nemotron](https://finetune.kymatalabs.com/p/nvidia-nemo-nemotron/) — RLHF & Preference
+- [stochasticai/xTuring](https://finetune.kymatalabs.com/p/stochasticai-xturing/) — PEFT & LoRA
 - [pykeio/ort](https://finetune.kymatalabs.com/p/pykeio-ort/) — Fine-Tuning Tools
 - [google/tunix](https://finetune.kymatalabs.com/p/google-tunix/) — Fine-Tuning Tools
 - [AI-Hypercomputer/maxtext](https://finetune.kymatalabs.com/p/ai-hypercomputer-maxtext/) — Fine-Tuning Tools
@@ -61,7 +61,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
 - [vllm-project/vime](https://finetune.kymatalabs.com/p/vllm-project-vime/) — Training Frameworks
 - [wuwangzhang1216/abliterix](https://finetune.kymatalabs.com/p/wuwangzhang1216-abliterix/) — PEFT & LoRA
-- [agentic-learning-ai-lab/deleting-weights](https://finetune.kymatalabs.com/p/agentic-learning-ai-lab-deleting-weights/) — Fine-Tuning Tools
+- [Gigaterlightning/Unsloth-LoRA-FineTune-GUI](https://finetune.kymatalabs.com/p/gigaterlightning-unsloth-lora-finetune-gui/) — RLHF & Preference
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
