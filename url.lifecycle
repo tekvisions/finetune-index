@@ -427,6 +427,29 @@
         }
       ],
       "evidence_sha256": "b8e797bf2983f3af8311bc440dd74ae6ec0292e835f10edcd4654bda9688e2fe"
+    },
+    {
+      "slug": "pykeio-ort",
+      "entity": "pykeio/ort",
+      "canonical_url": "https://finetune.kymatalabs.com/p/pykeio-ort/",
+      "repository": "https://github.com/pykeio/ort",
+      "summary": "Publisher description of pykeio/ort: Fast ML inference & training for ONNX models in Rust. The saved 2026-12-17 catalog classified it under Fine-Tuning Tools.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Fine-Tuning Tools work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T15:46:21.425771+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "c16099c3bc443501544cbd28f01547e009dabac5",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/pykeio/ort/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e78ba394ed0826094084ae06d378670b2ea4f5bb07530328b5a13164d648e929",
+          "blob_sha": "7e97bed7012a7dc8ede9e6080037a18567fdee95"
+        }
+      ],
+      "evidence_sha256": "e78ba394ed0826094084ae06d378670b2ea4f5bb07530328b5a13164d648e929"
     }
   ],
   "retirements": [],
