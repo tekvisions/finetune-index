@@ -2,7 +2,7 @@
 
 > The Fine-Tuning Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-19T14:57:28.189287+00:00
+Snapshot collected: 2026-12-20T15:12:57.347199+00:00
 Current catalog records: 186
 
 ## Sources and interpretation
@@ -24,8 +24,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 
 - [unslothai/unsloth](https://finetune.kymatalabs.com/p/unslothai-unsloth/) — RLHF & Preference
 - [hiyouga/LlamaFactory](https://finetune.kymatalabs.com/p/hiyouga-llamafactory/) — RLHF & Preference
-- [QwenAudio/CosyVoice](https://finetune.kymatalabs.com/p/qwenaudio-cosyvoice/) — Fine-Tuning Tools
 - [huggingface/peft](https://finetune.kymatalabs.com/p/huggingface-peft/) — PEFT & LoRA
+- [QwenAudio/CosyVoice](https://finetune.kymatalabs.com/p/qwenaudio-cosyvoice/) — Fine-Tuning Tools
 - [modelscope/ms-swift](https://finetune.kymatalabs.com/p/modelscope-ms-swift/) — RLHF & Preference
 - [axolotl-ai-cloud/axolotl](https://finetune.kymatalabs.com/p/axolotl-ai-cloud-axolotl/) — Training Frameworks
 - [bentoml/OpenLLM](https://finetune.kymatalabs.com/p/bentoml-openllm/) — RLHF & Preference
@@ -56,11 +56,11 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [calmrocks/ai-engineer-notebooks](https://finetune.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/) — PEFT & LoRA
 - [georgian-io/LLM-Finetuning-Toolkit](https://finetune.kymatalabs.com/p/georgian-io-llm-finetuning-toolkit/) — PEFT & LoRA
 - [DaoyuanLi2816/can-i-finetune-this](https://finetune.kymatalabs.com/p/daoyuanli2816-can-i-finetune-this/) — PEFT & LoRA
-- [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
 - [vllm-project/vime](https://finetune.kymatalabs.com/p/vllm-project-vime/) — Training Frameworks
+- [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
 - [Ta0p1/ResolveLab](https://finetune.kymatalabs.com/p/ta0p1-resolvelab/) — Fine-Tuning Tools
-- [wuwangzhang1216/abliterix](https://finetune.kymatalabs.com/p/wuwangzhang1216-abliterix/) — PEFT & LoRA
 - [Gigaterlightning/Unsloth-LoRA-FineTune-GUI](https://finetune.kymatalabs.com/p/gigaterlightning-unsloth-lora-finetune-gui/) — RLHF & Preference
+- [wuwangzhang1216/abliterix](https://finetune.kymatalabs.com/p/wuwangzhang1216-abliterix/) — PEFT & LoRA
 - [Enping-Hu/minimind-deep-dive](https://finetune.kymatalabs.com/p/enping-hu-minimind-deep-dive/) — RLHF & Preference
 
 <!-- Kymata discovery capabilities -->
