@@ -450,6 +450,75 @@
         }
       ],
       "evidence_sha256": "e78ba394ed0826094084ae06d378670b2ea4f5bb07530328b5a13164d648e929"
+    },
+    {
+      "slug": "gustavecortal-gpt-j-fine-tuning-example",
+      "entity": "gustavecortal/gpt-j-fine-tuning-example",
+      "canonical_url": "https://finetune.kymatalabs.com/p/gustavecortal-gpt-j-fine-tuning-example/",
+      "repository": "https://github.com/gustavecortal/gpt-j-fine-tuning-example",
+      "summary": "Publisher description of gustavecortal/gpt-j-fine-tuning-example: Fine-tuning 6-Billion GPT-J (& other models) with LoRA and 8-bit compression. The saved 2026-12-23 catalog classified it under PEFT & LoRA.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for PEFT & LoRA work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-23T16:32:54.352747+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "3238032bebeb41d8abaf583a34c6df66aac0bba6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/gustavecortal/gpt-j-fine-tuning-example/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "9fef9680bb0bdd65f57709fead2be83c472f5dcb2f8da24dabc4bcee11a58f9c",
+          "blob_sha": "8a7b222aa40ebf86b9605bc58cfbc33231d33984"
+        }
+      ],
+      "evidence_sha256": "9fef9680bb0bdd65f57709fead2be83c472f5dcb2f8da24dabc4bcee11a58f9c"
+    },
+    {
+      "slug": "sleekmike-finetune-gpt-j-6b-8-bit",
+      "entity": "sleekmike/Finetune_GPT-J_6B_8-bit",
+      "canonical_url": "https://finetune.kymatalabs.com/p/sleekmike-finetune-gpt-j-6b-8-bit/",
+      "repository": "https://github.com/sleekmike/Finetune_GPT-J_6B_8-bit",
+      "summary": "Publisher description of sleekmike/Finetune_GPT-J_6B_8-bit: Fine-tuning GPT-J-6B on colab or equivalent PC GPU with your custom datasets: 8-bit weights with low-rank adaptors (LoRA). The saved 2026-12-23 catalog classified it under PEFT & LoRA.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for PEFT & LoRA work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-23T16:32:54.352747+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "3238032bebeb41d8abaf583a34c6df66aac0bba6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/sleekmike/Finetune_GPT-J_6B_8-bit/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "fb644385fd4adf916e56c6bd68b56a25e14eb4926090254e9ff5110c12b4ba58",
+          "blob_sha": "a4d9b603ba71b0a25b78fecec618bd7bbc1692ec"
+        }
+      ],
+      "evidence_sha256": "fb644385fd4adf916e56c6bd68b56a25e14eb4926090254e9ff5110c12b4ba58"
+    },
+    {
+      "slug": "weiminwu2000-genome-factory",
+      "entity": "WeiminWu2000/Genome_Factory",
+      "canonical_url": "https://finetune.kymatalabs.com/p/weiminwu2000-genome-factory/",
+      "repository": "https://github.com/WeiminWu2000/Genome_Factory",
+      "summary": "Publisher description of WeiminWu2000/Genome_Factory: An Integrated Library for Tuning, Deploying and Interpreting Genomic Models. The saved 2026-12-23 catalog classified it under PEFT & LoRA.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for PEFT & LoRA work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-23T16:32:54.352747+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "3238032bebeb41d8abaf583a34c6df66aac0bba6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/WeiminWu2000/Genome_Factory/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "2e5171291ed1f3fbbe0f4e029ee09b58dc173bdfe1d9bed48bf9913901cc90ab",
+          "blob_sha": "5c5bda79c90d5580fc7c880f04bb0c05c166f445"
+        }
+      ],
+      "evidence_sha256": "2e5171291ed1f3fbbe0f4e029ee09b58dc173bdfe1d9bed48bf9913901cc90ab"
     }
   ],
   "retirements": [],
