@@ -519,6 +519,29 @@
         }
       ],
       "evidence_sha256": "2e5171291ed1f3fbbe0f4e029ee09b58dc173bdfe1d9bed48bf9913901cc90ab"
+    },
+    {
+      "slug": "calmrocks-ai-engineer-notebooks",
+      "entity": "calmrocks/ai-engineer-notebooks",
+      "canonical_url": "https://finetune.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/",
+      "repository": "https://github.com/calmrocks/ai-engineer-notebooks",
+      "summary": "Publisher description of calmrocks/ai-engineer-notebooks: Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set, model APIs, structured output, tool calling, RAG, evals-as-the-spine, agents (loop from scratch, tool design, guardrails, MCP, Skills), fine-tuning vs LoRA, prompt-injection/security, LLMOps, and customer craft. Runs on the free Groq API. The saved 2026-12-25 catalog classified it under PEFT & LoRA.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for PEFT & LoRA work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-25T16:30:44.788855+00:00",
+      "reviewed_on": "2026-12-26",
+      "last_successful_source_commit": "4a54115efbcd6306b7361f1e477ef24a7107e0ee",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-26 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/calmrocks/ai-engineer-notebooks/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "7be85653caae2743d60ba7563e9779af981b18b1954c90ce94eb9038a4376cc1",
+          "blob_sha": "7c0b4dd03b1bfe2baa297cebc050081e33cdd2a0"
+        }
+      ],
+      "evidence_sha256": "7be85653caae2743d60ba7563e9779af981b18b1954c90ce94eb9038a4376cc1"
     }
   ],
   "retirements": [],
