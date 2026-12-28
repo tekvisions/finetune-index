@@ -542,6 +542,29 @@
         }
       ],
       "evidence_sha256": "7be85653caae2743d60ba7563e9779af981b18b1954c90ce94eb9038a4376cc1"
+    },
+    {
+      "slug": "jackaduma-chatglm-lora-rlhf-pytorch",
+      "entity": "jackaduma/ChatGLM-LoRA-RLHF-PyTorch",
+      "canonical_url": "https://finetune.kymatalabs.com/p/jackaduma-chatglm-lora-rlhf-pytorch/",
+      "repository": "https://github.com/jackaduma/ChatGLM-LoRA-RLHF-PyTorch",
+      "summary": "Publisher description of jackaduma/ChatGLM-LoRA-RLHF-PyTorch: A full pipeline to finetune ChatGLM LLM with LoRA and RLHF on consumer hardware. Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the ChatGLM architecture. Basically ChatGPT but with ChatGLM. The saved 2026-12-27 catalog classified it under RLHF & Preference.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RLHF & Preference work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-27T16:04:39.894262+00:00",
+      "reviewed_on": "2026-12-28",
+      "last_successful_source_commit": "997bc406dcab07ad13ac41ad7fb43e652f4a08d6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/jackaduma/ChatGLM-LoRA-RLHF-PyTorch/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "64a159e6ef230e3a5555bd6a79cff53eefca8155bfaba4db3803db270f69aa38",
+          "blob_sha": "30f5fad1a53c9ff084c3a5bed9e66c5dc92859e8"
+        }
+      ],
+      "evidence_sha256": "64a159e6ef230e3a5555bd6a79cff53eefca8155bfaba4db3803db270f69aa38"
     }
   ],
   "retirements": [],
