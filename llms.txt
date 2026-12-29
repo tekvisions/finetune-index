@@ -2,8 +2,8 @@
 
 > The Fine-Tuning Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-28T19:58:34.648296+00:00
-Current catalog records: 184
+Snapshot collected: 2026-12-29T18:30:23.129266+00:00
+Current catalog records: 183
 
 ## Sources and interpretation
 
@@ -33,12 +33,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [bentoml/OpenLLM](https://finetune.kymatalabs.com/p/bentoml-openllm/) — RLHF & Preference
 - [oumi-ai/oumi](https://finetune.kymatalabs.com/p/oumi-ai-oumi/) — RLHF & Preference
 - [Marker-Inc-Korea/AutoRAG](https://finetune.kymatalabs.com/p/marker-inc-korea-autorag/) — PEFT & LoRA
-- [Kiln-AI/Kiln](https://finetune.kymatalabs.com/p/kiln-ai-kiln/) — RLHF & Preference
 - [ramonw18/llama-stack](https://finetune.kymatalabs.com/p/ramonw18-llama-stack/) — RLHF & Preference
-- [chaochavez6098/llama-factory](https://finetune.kymatalabs.com/p/chaochavez6098-llama-factory/) — RLHF & Preference
-- [bumorales/text-generation-webui](https://finetune.kymatalabs.com/p/bumorales-text-generation-webui/) — PEFT & LoRA
-- [nataliealvarez/peft-lib](https://finetune.kymatalabs.com/p/nataliealvarez-peft-lib/) — RLHF & Preference
 - [Catherineparker9921/huggingface-autotrain](https://finetune.kymatalabs.com/p/catherineparker9921-huggingface-autotrain/) — PEFT & LoRA
+- [nataliealvarez/peft-lib](https://finetune.kymatalabs.com/p/nataliealvarez-peft-lib/) — RLHF & Preference
+- [Kiln-AI/Kiln](https://finetune.kymatalabs.com/p/kiln-ai-kiln/) — RLHF & Preference
 - [h2oai/h2o-llmstudio](https://finetune.kymatalabs.com/p/h2oai-h2o-llmstudio/) — Training Frameworks
 - [shibing624/MedicalGPT](https://finetune.kymatalabs.com/p/shibing624-medicalgpt/) — RLHF & Preference
 - [amitshekhariitbhu/ai-engineering-interview-questions](https://finetune.kymatalabs.com/p/amitshekhariitbhu-ai-engineering-interview-questions/) — Quantize & Merge
@@ -60,8 +58,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [shootthesound/Fizgig](https://finetune.kymatalabs.com/p/shootthesound-fizgig/) — PEFT & LoRA
 - [InternScience/GraphGen](https://finetune.kymatalabs.com/p/internscience-graphgen/) — Training Data
 - [DaoyuanLi2816/can-i-finetune-this](https://finetune.kymatalabs.com/p/daoyuanli2816-can-i-finetune-this/) — PEFT & LoRA
+- [Pixfanthav/Metheus](https://finetune.kymatalabs.com/p/pixfanthav-metheus/) — PEFT & LoRA
 - [georgian-io/LLM-Finetuning-Toolkit](https://finetune.kymatalabs.com/p/georgian-io-llm-finetuning-toolkit/) — PEFT & LoRA
 - [kaito-project/aikit](https://finetune.kymatalabs.com/p/kaito-project-aikit/) — Fine-Tuning Tools
+- [vllm-project/vime](https://finetune.kymatalabs.com/p/vllm-project-vime/) — Training Frameworks
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
