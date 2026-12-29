@@ -565,6 +565,28 @@
         }
       ],
       "evidence_sha256": "64a159e6ef230e3a5555bd6a79cff53eefca8155bfaba4db3803db270f69aa38"
+    },
+    {
+      "slug": "datawhalechina-post-training-of-llms",
+      "entity": "datawhalechina/post-training-of-llms",
+      "canonical_url": "https://finetune.kymatalabs.com/p/datawhalechina-post-training-of-llms/",
+      "repository": "https://github.com/datawhalechina/post-training-of-llms",
+      "summary": "The saved 2026-12-28 catalog classified datawhalechina/post-training-of-llms under Fine-Tuning Tools; its publisher description (in Chinese) presented it as a Chinese translation and study guide for the DeepLearning.AI Post-training of LLMs course, with translated lessons, topic notes and example code. The publisher repository returned HTTP 404 on the GitHub API during the 2026-12-29 check; that does not establish whether it was deleted, renamed without a redirect or made private.",
+      "selection_context": "Use this dated reference to trace the previously indexed project and its historical catalog classification; for the underlying material see the DeepLearning.AI course page, and choose a currently available alternative from the ranked catalog.",
+      "limitations": "The publisher source is currently unavailable and the Wayback Machine holds no archived copy of it, so this reference relies only on the saved catalog record and the course page the project described itself as translating. The project's own documentation, installation, licensing and maintenance could not be verified. No current rank or momentum score is assigned, and no runtime test or benchmark is claimed.",
+      "last_catalog_snapshot": "2026-12-28T19:58:34.648296+00:00",
+      "reviewed_on": "2026-12-29",
+      "last_successful_source_commit": "241f17df95d32b51a7461508933c695e8ce84593",
+      "decision": "Preserve the existing published URL as a dated historical reference while the publisher source is unavailable.",
+      "upstream_status": "publisher source unavailable (HTTP 404) on the 2026-12-29 check; no archived copy exists, so the saved catalog record and the referenced course page were used",
+      "primary_sources": [
+        {
+          "url": "https://www.deeplearning.ai/courses/post-training-of-llms",
+          "title": "Post-training of LLMs course page (DeepLearning.AI), the course this project described itself as translating",
+          "evidence_sha256": "b99800c8a9ac912fb54e1ddc548da434966539c776ecf5b79ee1e769ede664e2"
+        }
+      ],
+      "evidence_sha256": "b99800c8a9ac912fb54e1ddc548da434966539c776ecf5b79ee1e769ede664e2"
     }
   ],
   "retirements": [],
